@@ -1,0 +1,13 @@
+table th {/*table内のthに対して*/
+  padding: 20px;/*上下左右10pxずつ*/
+  color: skyblue;
+  border: solid 1px gray;
+  background-color: powderblue;
+}
+
+table td {/*table内のtdに対して*/
+  padding: 5px 20px;/*上下5pxで左右10px*/
+  color: gray;
+  border: solid 1px gray;
+}
+
